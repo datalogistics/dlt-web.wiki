@@ -1,6 +1,6 @@
 ## Auth Stuff
 
-- User Should be able to register and login whether there are UNIS instances in cfg.authArr or not
+- User Should be able to register and login whether there are UNIS instances in `cfg.authArr` or not
 - If there is a UNIS instance in authArr
     - ENABLE_AUTH should also be enabled in UNIS
     - If both conditions are satisfied it should successfully be able to login to Unis which can be observed by looking at the result /login in UNIS logs or  if not able to login then there would be a warning in dlt-web logs as well.
